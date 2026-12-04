@@ -1,0 +1,117 @@
+.dock button.dock-item[title] {
+  border: 0;
+  padding: 0;
+  border-radius: 10px;
+  background: transparent;
+  cursor: pointer;
+}
+.wardrobe {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+}
+.wardrobe-mirror {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 46% 46% 12px 12px;
+  background: var(--paper);
+}
+.wardrobe-mirror img, .whisky-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.outfit-palette {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.outfit-choice {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.outfit-choice img { display: block; width: 100%; height: auto; }
+.outfit-choice span { display: block; padding: 5px 2px; font-size: 12px; }
+.outfit-choice[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.outfit-choice b {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  border-radius: 50%;
+  background: var(--ink);
+  color: var(--paper);
+  width: 19px;
+  line-height: 19px;
+}
+/* Two floating prints share the native dialog's backdrop and focus handling. */
+.photo-preview {
+  width: min(90vw, 850px, 115dvh);
+  max-height: 94dvh;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.photo-preview::backdrop {
+  background: rgb(20 19 21 / 64%);
+  backdrop-filter: blur(9px);
+}
+.photo-preview .dialog-content { position: relative; padding: 48px 5% 30px; }
+.photo-preview .dialog-close {
+  z-index: 2;
+  top: 3px;
+  right: 4px;
+  width: 40px;
+  height: 40px;
+  color: white;
+  background: #353438;
+  border: 1px solid #ffffff70;
+}
+.whisky-photos { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+.whisky-photos figure {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border: 6px solid #fffaf2;
+  border-radius: 5px;
+  box-shadow: 0 8px 18px #0005;
+  transform: rotate(-4deg);
+}
+.whisky-photos figure + figure { transform: translate(-2%, 2%) rotate(4deg); }
+.whisky-photos figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 13% 5% 5%;
+  background: linear-gradient(transparent, rgb(18 13 13 / 78%));
+  color: white;
+  text-align: center;
+  text-shadow: 0 1px 4px #201913;
+  font: italic 400 clamp(21px, 2.3vw, 32px)/1.15 Neucha, cursive;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .photo-preview[open] .whisky-photos { animation: show-prints .22s ease-out; }
+  @keyframes show-prints {
+    from { opacity: 0; transform: translateY(12px) scale(.97); }
+    to { opacity: 1; transform: none; }
+  }
+}
+@media (max-width: 600px) {
+  .wardrobe, .whisky-photos { grid-template-columns: 1fr; }
+  .photo-preview { width: min(94vw, 390px); }
+  .whisky-photos figure { width: min(78%, 30dvh); }
+  .whisky-photos figure + figure { justify-self: end; margin-top: -8%; }
+  .whisky-photos figcaption { font-size: 20px; }
+  .wardrobe-mirror { width: min(100%, 32dvh); margin: auto; }
+  .outfit-palette { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dock button.dock-item:hover { transform: none; }
+  .dock button.dock-item { transition: none; }
+}

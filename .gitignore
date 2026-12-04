@@ -1,0 +1,12 @@
+node_modules/
+.pnpm-store/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+.openai/
+/CASES_DRAFT.md
+/VKUSVILL_CASE_DRAFT.md
+/artwork/*
+!/artwork/avatar-rig/

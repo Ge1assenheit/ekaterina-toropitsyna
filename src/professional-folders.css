@@ -1,0 +1,127 @@
+.profile-sheet { container-type: inline-size; line-height: 1.5; margin-top: 16px; }
+.profile-sheet p { margin: .5em 0 1em; }
+.profile-sheet h3 { font-weight: 600; font-family: inherit; font-size: 20px; line-height: 1.2; margin: 24px 0 12px; }
+.experience-list { margin: 20px 0; }
+.experience-list div { display: grid; grid-template-columns: 9em 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+.experience-list dt, .profile-fold summary { font-weight: 600; }
+.experience-list dd, .career-lines dd { margin: 0; }
+.profile-fold { border-top: 1px solid var(--line); padding: 12px 0; }
+.profile-fold summary { cursor: pointer; padding-block: 3px; }
+.career-lines > div { display: grid; grid-template-columns: 6rem 1fr; gap: 10px; margin-bottom: 14px; }
+.career-lines dt { color: var(--accent); }
+.career-lines strong, .work-roadmap strong { display: block; }
+.profile-sheet a { color: var(--accent); text-underline-offset: 3px; }
+.profile-action { display: inline-block; padding: 10px 16px; border: 1px solid var(--accent); border-radius: 24px; background: transparent; color: var(--accent); font: inherit; cursor: pointer; text-decoration: none; }
+.profile-fold + .profile-action { margin-top: 12px; }
+.work-formats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0 0 22px; }
+.work-formats > div {
+  padding: 14px;
+  border: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--line) 7%, var(--card));
+}
+.work-formats dt { color: var(--accent); font-size: 16px; font-weight: 500; line-height: 1.25; }
+.work-formats dd { color: var(--ink); font-size: 14px; line-height: 1.45; margin: 6px 0 0; }
+.work-roadmap { display: grid; gap: 0; counter-reset: work-step; list-style: none; margin: 16px 0 28px; padding: 0; }
+.work-roadmap li { display: grid; grid-template-columns: 26px minmax(120px, .42fr) minmax(0, 1fr); align-items: baseline; gap: 10px; counter-increment: work-step; padding: 11px 0; border-top: 1px solid color-mix(in srgb, var(--line) 50%, transparent); }
+.work-roadmap li::before { content: '0' counter(work-step); color: var(--accent); font-size: 13px; font-weight: 500; }
+.work-roadmap strong { font-size: 15px; font-weight: 500; line-height: 1.4; }
+.profile-sheet .work-roadmap p { color: var(--muted); font-size: 14px; line-height: 1.4; margin: 0; }
+.work-footer { display: grid; justify-items: start; gap: 20px; }
+.work-related { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; width: 100%; padding-top: 12px; border-top: 1px solid color-mix(in srgb, var(--line) 50%, transparent); }
+.work-related button { display: grid; justify-items: start; gap: 2px; padding: 6px 0; border: 0; background: none; color: var(--ink); text-align: left; font: inherit; cursor: pointer; }
+.work-related strong { font-weight: 500; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.work-related button:hover strong { color: var(--accent); text-decoration-color: currentColor; }
+.work-related span { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.profile-sheet :is(summary,button,a):focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.folder-dialog .experience-intro { max-width: 48ch; margin: 0 0 18px; font-size: 18px; line-height: 1.45; letter-spacing: -.015em; text-wrap: balance; }
+.experience-intro + .profile-sheet { margin-top: 0; }
+.experience-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0 0 24px; padding: 12px 0 14px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.experience-facts > div { display: grid; align-content: start; gap: 4px; min-width: 0; }
+.experience-facts strong { color: var(--accent); font-size: clamp(22px, 2.25vw, 24px); font-weight: 500; line-height: 1.14; letter-spacing: -.03em; white-space: nowrap; }
+.experience-facts span { font-size: 14px; line-height: 1.4; }
+.profile-sheet .experience-section-title { margin: 0 0 13px; font-size: 20px; }
+.experience-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 0 0 26px; }
+.experience-list div { display: block; padding: 0; border-top: 0; }
+.experience-list dt { margin-bottom: 5px; color: var(--accent); font-size: 15px; font-weight: 500; }
+.experience-list dd { font-size: 15px; line-height: 1.45; }
+.profile-fold summary { font-size: 18px; font-weight: 500; }
+.experience-section { padding: 20px 0 24px; border-top: 1px solid var(--line); }
+.experience-section h3 { margin: 0 0 16px; }
+.career-lines { margin: 0; }
+.career-lines > div { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; margin: 0; padding: 14px 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 45%, transparent); }
+.career-lines > div:first-child { padding-top: 4px; }
+.career-lines > div:last-child { padding-bottom: 4px; border-bottom: 0; }
+.career-lines dt { color: var(--accent); font-size: 14px; line-height: 1.45; }
+.career-lines strong { display: block; font-size: 16px; font-weight: 500; line-height: 1.35; }
+.career-lines a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+.career-lines a:hover { color: var(--accent); text-decoration-color: currentColor; }
+.career-role, .career-summary { display: block; margin-top: 3px; line-height: 1.4; }
+.career-role { font-size: 15px; }
+.career-summary { color: var(--muted); font-size: 14px; }
+.career-earlier > div + div { margin-top: 12px; }
+.experience-practice { padding-bottom: 23px; }
+.experience-practice h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin: 0 0 16px; }
+.experience-practice h3 span { color: var(--muted); font-size: 14px; font-weight: 400; white-space: nowrap; }
+.experience-cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.profile-sheet .experience-practice-note { margin: 13px 0 0; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.profile-sheet .experience-case { display: flex; flex-direction: column; gap: 6px; min-height: 96px; padding: 15px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
+.profile-sheet a.experience-case:hover { border-color: var(--accent); transform: translateY(-2px); }
+.experience-case strong { font-size: 16px; font-weight: 500; line-height: 1.25; }
+.experience-case span { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.experience-bottom-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding: 20px 0 24px; border-top: 1px solid var(--line); }
+.experience-bottom-grid > section { display: flex; flex-direction: column; min-width: 0; }
+.experience-bottom-grid h3 { margin: 0 0 16px; }
+.experience-bottom-card { flex: 1; box-sizing: border-box; }
+.profile-sheet .experience-product .experience-case { justify-content: flex-start; }
+.education-card { display: flex; flex-direction: column; justify-content: flex-start; gap: 12px; min-height: 140px; padding: 15px; border: 1px solid var(--line); border-radius: 9px; }
+.education-card > div + div { padding-top: 11px; border-top: 1px solid color-mix(in srgb, var(--line) 45%, transparent); }
+.education-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.education-card a { display: block; color: var(--ink); font-size: 16px; font-weight: 500; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.education-card a:hover { color: var(--accent); text-decoration-color: currentColor; }
+.education-card .education-grade { color: var(--muted); font-size: 14px; line-height: 1.4; white-space: nowrap; }
+.education-card .education-degree { display: block; margin-top: 3px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+.profile-sheet .experience-section-title, .experience-section h3, .experience-bottom-grid h3 { font-weight: 500; }
+.experience-technology { border-top: 1px solid var(--line); padding: 20px 0 24px; }
+.experience-technology h3 { margin: 0 0 16px; font-weight: 500; }
+.experience-technology-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.experience-technology-grid > div { min-width: 0; }
+.experience-technology-grid h4 { margin: 0 0 5px; color: var(--accent); font-size: 15px; font-weight: 500; line-height: 1.35; }
+.profile-sheet .experience-technology-grid p { margin: 0; font-size: 15px; line-height: 1.45; }
+.profile-sheet .experience-technology-note { display: grid; gap: 5px; margin: 20px 0 0; padding-left: 14px; border-left: 2px solid var(--accent); font-size: 15px; line-height: 1.45; }
+.experience-technology-note strong { font-weight: 500; }
+.experience-technology-note span { color: var(--muted); }
+.experience-skills { border-top: 1px solid var(--line); padding-top: 20px; }
+.experience-skills h3 { margin: 0 0 16px; font-size: 20px; font-weight: 500; }
+.experience-skills-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 22px; margin: 0 0 4px; }
+.experience-skills-list div { min-width: 0; }
+.experience-skills-list dt { color: var(--accent); font-size: 15px; font-weight: 500; line-height: 1.35; }
+.experience-skills-list dd { margin: 5px 0 0; color: var(--muted); font-size: 15px; line-height: 1.45; }
+.profile-sheet .experience-skills-list a { color: var(--ink); text-decoration-color: var(--line); }
+.profile-sheet .experience-skills-list a:hover { color: var(--accent); text-decoration-color: currentColor; }
+.experience-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding-top: 22px; border-top: 1px solid var(--line); }
+.experience-skills + .experience-actions { border-top: 0; padding-top: 16px; }
+.profile-sheet .experience-contact { background: var(--accent); color: var(--card); font-weight: 500; }
+.profile-sheet .experience-contact:hover { opacity: .87; }
+.experience-work-link { border: 0; padding: 8px 0; background: none; color: var(--ink); font: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; cursor: pointer; }
+@container (max-width: 520px) {
+  .work-formats { grid-template-columns: 1fr; }
+  .work-roadmap li { grid-template-columns: 26px minmax(0, 1fr); gap: 3px 10px; }
+  .work-roadmap li::before { grid-row: 1 / 3; }
+  .work-roadmap p { grid-column: 2; }
+  .experience-list div, .career-lines > div { grid-template-columns: 1fr; gap: 4px; }
+  .experience-bottom-grid { grid-template-columns: 1fr; gap: 22px; }
+  .experience-technology-grid { grid-template-columns: 1fr; gap: 16px; }
+  .experience-skills-list { grid-template-columns: 1fr; gap: 18px; }
+}
+@container (max-width: 440px) {
+  .work-related { grid-template-columns: 1fr; }
+  .experience-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; }
+  .experience-facts > div:last-child { grid-column: 1 / -1; }
+  .experience-list, .experience-cases { grid-template-columns: 1fr; }
+  .experience-list { gap: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .profile-sheet .experience-case { transition: none; }
+  .profile-sheet a.experience-case:hover { transform: none; }
+}

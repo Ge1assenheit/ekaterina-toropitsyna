@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Спроектировала цифровой отбор и организовала два запуска. Организаторы двух вузов получили панель управления приёмом.">
+  <title>ВкусВилл · Автоматизация приёма в РЭУ и Росбиотехе — кейс Екатерины Торопицыной</title>
+  <link rel="stylesheet" href="./genera.css?v=18">
+  <link rel="stylesheet" href="./cases-shared.css?v=sectors-1">
+  <link rel="stylesheet" href="./vkusvill.css?v=8">
+</head>
+<body>
+  <a class="skip-link" href="#story">К содержанию</a>
+  <header class="case-header">
+    <a class="back-link" href="../index.html#cases" aria-label="Вернуться к папке Кейсы">← <span>К кейсам</span></a>
+    <span class="case-owner">Екатерина Торопицына <span aria-hidden="true">✳</span> Портфолио</span>
+  </header>
+
+  <main id="story">
+    <section class="hero" aria-labelledby="case-title">
+      <header class="hero-heading">
+        <div class="case-meta-row"><p class="eyebrow">КЕЙС 01 · ПРОДУКТ 0 → 1 <span>·</span> PRODUCT & DELIVERY LEAD <span>·</span> 2025–2026</p><p class="eyebrow case-sector">EDTECH</p></div>
+        <h1 id="case-title">ВкусВилл: от пилота в Telegram до <mark>системы отбора</mark> в магистратуры двух вузов</h1>
+      </header>
+      <div class="hero-copy">
+        <p class="hero-lede">ВкусВиллу нужна была система для приёмной комиссии магистратуры РЭУ. До набора оставалось около двух месяцев. Я определила состав MVP и со своей командой запустила два Telegram-бота с ИИ-помощником. Боты принимали работы и сообщали результаты. ИИ готовил сводку по работе абитуриента, а оценку выставлял эксперт.</p>
+        <p class="hero-lede">После первого отбора ВкусВилл вернулся ко мне за полной версией для двух вузов. Я спроектировала сервис и согласовала его с заказчиком. За четыре месяца мы доработали ботов и запустили веб-сервис, в котором организаторы сами управляли приёмом в РЭУ и Росбиотехе.</p>
+      </div>
+      <div class="hero-visual vkus-hero-visual"><a href="../assets/vkusvill/dashboard-reu.jpg" target="_blank" rel="noopener" aria-label="Открыть дашборд РЭУ крупнее"><img src="../assets/vkusvill/dashboard-reu.jpg" alt="Дашборд системы приёма для РЭУ с конверсией по этапам и средним баллом" width="1280" height="726" fetchpriority="high"></a>
+        <div class="project-sites">
+          <a class="live-site-link" href="https://vv-rea.management/" target="_blank" rel="noopener noreferrer">Магистратура РЭУ <span aria-hidden="true">↗</span></a>
+          <a class="live-site-link" href="https://vv-pp.engineering/" target="_blank" rel="noopener noreferrer">Магистратура Росбиотеха <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-facts" aria-label="Ключевые факты проекта">
+          <div><strong>≈ 2 месяца</strong><span>до первого приёма на MVP</span></div>
+          <div><strong>≈ 4 месяца</strong><span>на полную версию к следующему приёму</span></div>
+          <div><strong>2 университета</strong><span>РЭУ, затем Росбиотех</span></div>
+        </div>
+        <p class="team-note"><strong>Команда · 4 человека.</strong> Я, backend-разработчик, UX/UI-дизайнер, frontend-разработчик + AI-помощник 😄</p>
+        <nav class="case-jumps" aria-label="Перейти к разделу кейса">
+          <a href="#pilot">Боты и ИИ-помощник</a>
+          <a href="#campaigns">Два набора в цифрах</a>
+          <a href="#full-version">Решения после пилота</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="story-block">
+      <p class="section-marker">01 / АВТОМАТИЗАЦИЯ ПРИЁМА</p>
+      <div class="story-body">
+        <h2>Как провести абитуриента от первого письма до собеседования</h2>
+        <p>На первом этапе абитуриент подаёт заявку, пишет мотивационное письмо и записывает видеовизитку. Если проходит, получает кейс от подразделения ВкусВилла. После успешного решения его приглашают на собеседование. Для поступающего важен один простой вопрос — что делать дальше и сколько времени осталось.</p>
+        <p>Для организатора за каждым таким переходом стоит проверка. Работы оценивали эксперты двух уровней с разными зонами ответственности. Нужно было собрать оценки, учесть вес каждой в итоговом балле и вовремя сообщить результат кандидату. Мы автоматизировали сбор работ, расчёт баллов и сообщения. Эксперты могли сосредоточиться на содержании работ и собеседованиях.</p>
+      </div>
+    </section>
+
+    <section class="story-block" id="pilot">
+      <p class="section-marker">02 / MVP</p>
+      <div class="story-body">
+        <h2>Что я включила в MVP за два месяца до набора</h2>
+        <p>Я взяла за основу один полный цикл отбора. Абитуриент должен сдать работу и узнать следующий шаг, эксперт — вернуть оценку, а организатор — видеть, где остановилась заявка. Для первого приёма мы связали два Telegram-бота с воронкой в CRM. Отдельная панель появилась уже после пилота.</p>
+        <p>ИИ я отвела конкретную задачу — подготовить краткую сводку по письму и отзывам. У экспертов двух уровней были разные критерии и веса оценок, поэтому баллы выставляли люди, а система рассчитывала итог.</p>
+        <div class="telegram-visuals" aria-label="Экраны бота поступающего">
+          <a href="../assets/vkusvill/telegram-start.jpg" target="_blank" rel="noopener" aria-label="Открыть приветствие бота поступающего крупнее"><img src="../assets/vkusvill/telegram-start.jpg" alt="Бот ВкусВилла объясняет условия грантов и стипендий, затем показывает порядок вступительных заданий" width="1181" height="2560" loading="lazy"></a>
+          <a href="../assets/vkusvill/telegram-stage-two.jpg" target="_blank" rel="noopener" aria-label="Открыть переход ко второму этапу отбора крупнее"><img src="../assets/vkusvill/telegram-stage-two.jpg" alt="Бот сообщает результат первого задания, передаёт комментарий команды и открывает второй этап отбора" width="1181" height="2560" loading="lazy"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-block" id="campaigns">
+      <p class="section-marker">03 / ДВА НАБОРА</p>
+      <div class="story-body">
+        <h2>От 79 абитуриентов в одном вузе до 128 в двух</h2>
+        <p>В 2025 году <strong>79 абитуриентов</strong> вошли в бот РЭУ. Эксперты проверили работы, а бот вернул кандидатам результаты и открыл следующий этап тем, кто прошёл. По итогам приёма <strong>23 человека зачислили</strong>.</p>
+        <div class="funnel" role="img" aria-label="Воронка РЭУ 2025: 79 в боте, 53 прошли первый этап, 46 прошли второй этап, 23 зачислены">
+          <p class="funnel-title">РЭУ · ПРИЁМ 2025</p>
+          <div><strong>79</strong><span>в боте</span></div>
+          <div><strong>53</strong><span>первый этап</span></div>
+          <div><strong>46</strong><span>второй этап</span></div>
+          <div><strong>23</strong><span>зачислены</span></div>
+        </div>
+        <div class="funnel" role="group" aria-labelledby="reu-2026">
+          <p class="funnel-title" id="reu-2026">РЭУ · ПРИЁМ 2026</p>
+          <div><strong>86</strong><span>в боте</span></div>
+          <div><strong>67</strong><span>первый этап</span></div>
+          <div><strong>47</strong><span>второй этап</span></div>
+          <div><strong>—</strong><span>зачислены · нет данных</span></div>
+        </div>
+        <div class="funnel funnel-total" role="group" aria-labelledby="both-2026">
+          <p class="funnel-title" id="both-2026">Итого по двум вузам · РЭУ и Росбиотех · 2026</p>
+          <div><strong>128</strong><span>в боте: 86 в РЭУ и 42 в Росбиотехе</span></div>
+          <div><strong>99</strong><span>прошли первый этап</span></div>
+          <div><strong>73</strong><span>прошли второй этап</span></div>
+          <div><strong>+62%</strong><span>участников к набору 2025 года с подключением второго вуза</span></div>
+        </div>
+        <p class="turning-point">После первого приёма <strong>ВкусВилл вернулся с повторным заказом</strong>. Во время первой кампании даже для переноса срока или изменения веса оценки организаторам приходилось обращаться к нашему разработчику. Для нового набора им нужна была возможность менять эти правила самостоятельно.</p>
+      </div>
+    </section>
+
+    <section class="story-block" id="full-version">
+      <p class="section-marker">04 / ИЗ MVP В ПРОДУКТ</p>
+      <div class="story-body">
+        <h2>Как я спроектировала систему приёма для двух вузов на основе MVP</h2>
+        <p>Готового ТЗ не было. После первого приёма команда ВкусВилла передала мне отзывы организаторов, проверяющих и абитуриентов и рассказала, что хочет изменить к следующему набору. По этим материалам я спроектировала сценарии для каждой роли. Кандидату важно вовремя узнать результат и выбрать время интервью. Эксперту — увидеть очередь работ. Организатору — заметить задержку и вмешаться, пока у кандидата ещё есть время.</p>
+        <p>До разработки я собрала сценарии в документе «Образ финального результата». По нему мы с заказчиком согласовали, какие решения комиссия сможет принимать сама и что для этого нужно разработать к следующему набору.</p>
+        <h3>Какие изменения я передала организаторам</h3>
+        <p>Опыт РЭУ показал, где команда зависела от разработчика: даже перенос дедлайна требовал его участия. Я вынесла в панель сроки этапов, проходные баллы и веса оценок. Организатор мог менять правила своей программы, а боты продолжали вести кандидатов по этим правилам.</p>
+        <figure class="image-stack vkus-visuals"><a href="../assets/vkusvill/stages-clean.png" target="_blank" rel="noopener"><img src="../assets/vkusvill/stages-clean.png" alt="Настройки сроков и критериев отбора по этапам" width="1976" height="1122" loading="lazy"></a></figure>
+        <h3 id="interviews">Как я связала запись на собеседование с расписанием экспертов</h3>
+        <p>Кандидату нужно выбрать время, эксперту — подготовиться к встрече, а комиссии — увидеть, где не хватает проверяющих. Я связала эти действия в один сценарий: эксперт отмечает свободное время в боте, кандидат выбирает слот, а перед встречей бот передаёт эксперту материалы работы. В общем расписании организатор видит интервалы без экспертов и может назначить проверяющего.</p>
+        <figure class="image-stack vkus-visuals"><a href="../assets/vkusvill/interviews.jpg" target="_blank" rel="noopener" aria-label="Открыть расписание собеседований крупнее"><img src="../assets/vkusvill/interviews.jpg" alt="Расписание комиссии: число экспертов в каждом интервале и список проверяющих на выбранную встречу" width="1280" height="744" loading="lazy"></a></figure>
+        <h3 id="miniapp">Как я связала анкету абитуриента с процессом отбора</h3>
+        <p>Для анкет я предусмотрела мини-приложение с обработкой персональных данных на российском сервере и отдельное хранилище для файлов. Абитуриент заполняет основные сведения, а информацию об образовании и работе добавляет по желанию.</p>
+        <div class="miniapp-views">
+          <a href="../assets/vkusvill/miniapp-application.png" target="_blank" rel="noopener"><img src="../assets/vkusvill/miniapp-application.png" width="800" height="1512" alt="Начало анкеты абитуриента с обязательными полями" loading="lazy"></a>
+          <a href="../assets/vkusvill/miniapp-experience.png" target="_blank" rel="noopener"><img src="../assets/vkusvill/miniapp-experience.png" width="800" height="1736" alt="Продолжение анкеты: образование, опыт работы и отправка" loading="lazy"></a>
+        </div>
+        <p>В amoCRM комиссия отслеживает этапы и фиксирует решение после интервью, а бот сообщает результат кандидату. Перед запуском мы проверили этот путь целиком — от подачи работы до ответа абитуриенту.</p>
+      </div>
+    </section>
+
+    <section class="story-block">
+      <p class="section-marker">05 / СЛЕДУЮЩИЙ ПРИЁМ</p>
+      <div class="story-body">
+        <h2>В следующий приём подключился Росбиотех</h2>
+        <p>В 2026 году в бота вошли <strong>86 абитуриентов РЭУ и 42 абитуриента Росбиотеха</strong>. Организатор мог переключать университеты в одной панели и видеть воронку каждой программы отдельно.</p>
+        <p>В РЭУ первый этап прошли <strong>67 из 86</strong> вошедших в бот (78%). Годом раньше этот этап прошли <strong>53 из 79</strong> (67%).</p>
+        <p>Программы ВкусВилла в двух вузах — <a href="https://vv-rea.management/">«Проектное управление в модели клиентократии» в РЭУ</a> и <a href="https://vv-pp.engineering/">«Инженерия продуктов питания» в Росбиотехе</a>.</p>
+        <div class="image-stack vkus-visuals"><a href="../assets/vkusvill/dashboard-rosbiotech.jpg" target="_blank" rel="noopener" aria-label="Открыть дашборд Росбиотеха крупнее"><img src="../assets/vkusvill/dashboard-rosbiotech.jpg" alt="Дашборд Росбиотеха с конверсией поступающих по этапам отбора" width="1280" height="725" loading="lazy"></a></div>
+      </div>
+    </section>
+
+    <section class="outcome">
+      <p class="section-marker">06 / ИТОГ</p>
+      <h2>После пилота ВкусВилл доверил нам следующий приём</h2>
+      <div class="outcome-grid">
+        <p>В обоих запусках я вела переговоры с заказчиком, оценивала стоимость и согласовывала сроки. Когда добавлялись функции, пересматривала бюджет и план разработки. Для первого определила, какие действия абитуриента и эксперта нужно связать в ботах. Для второго превратила опыт организаторов в требования к панели и руководила разработкой до следующей кампании.</p>
+        <p>Мы запустили веб-сервис приёмной комиссии для двух вузов в десктопной и мобильной версиях. Организаторы сами задают правила кампании и видят, у кого подходит срок проверки. Кандидат получает балл, комментарий и следующее задание в том же боте, где подал заявку.</p>
+      </div>
+    </section>
+
+    <nav class="next-case" aria-label="Следующий кейс"><a href="./vtoraya-smena.html">Следующий кейс · «Вторая смена» →</a></nav>
+    <section class="contact-cta" aria-label="Связаться со мной">
+      <p class="contact-eyebrow">НА СВЯЗИ <span aria-hidden="true">↗</span></p>
+      <h2>Сколько времени ваша команда тратит на одну заявку?</h2>
+      <p class="contact-intro">Если сотрудники вручную переносят данные, читают документы и напоминают коллегам о сроках, я помогу сократить эту работу. Спроектирую автоматизацию, а для разбора документов — ИИ-помощника. На пилоте сравним, сколько минут уходит на заявку и сколько заявок команда успевает обработать за день.</p>
+      <details class="contact-reveal">
+        <summary>Обсудить автоматизацию <span aria-hidden="true">↗</span></summary>
+        <div class="contact-links">
+          <a href="mailto:toropitcyna.e@gmail.com"><small>ПОЧТА</small><strong>toropitcyna.e@gmail.com</strong></a>
+          <a href="https://t.me/Gelassenheit_kt" target="_blank" rel="noopener noreferrer"><small>TELEGRAM</small><strong>@Gelassenheit_kt</strong></a>
+          <a href="tel:+79084429364"><small>ТЕЛЕФОН</small><strong>+7 908 442-93-64</strong></a>
+          <p>Могу пропустить звонок — лучше написать в мессенджер.</p>
+        </div>
+      </details>
+      <a class="back-to-cases" href="../index.html#cases">← Вернуться к кейсам</a>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="description" content="Создала B2B SaaS с нуля. Исследовала работу продавцов Wildberries, спроектировала пользовательские сценарии и запустила с командой сервис аналитики.">
+  <title>GenEra — кейс Екатерины Торопицыной</title>
+  <link rel="stylesheet" href="./genera.css?v=18">
+  <link rel="stylesheet" href="./cases-shared.css?v=sectors-1">
+</head>
+<body>
+  <a class="skip-link" href="#story">К содержанию</a>
+  <header class="case-header">
+    <a class="back-link" href="../index.html#cases" aria-label="Вернуться к папке Кейсы">← <span>К кейсам</span></a>
+    <span class="case-owner">Екатерина Торопицына <span aria-hidden="true">✳</span> Портфолио</span>
+  </header>
+
+  <main id="story">
+    <section class="hero" aria-labelledby="case-title">
+      <header class="hero-heading">
+        <div class="case-meta-row"><p class="eyebrow">КЕЙС 03 · ПРОДУКТ 0 → 1 <span>·</span> PRODUCT & DELIVERY LEAD <span>·</span> 2025</p><p class="eyebrow case-sector">E-COMMERCE</p></div>
+        <h1 id="case-title">GenEra: из таблицы — в <mark>B2B SaaS</mark> для продавцов Wildberries</h1>
+      </header>
+      <div class="hero-copy">
+        <p class="hero-lede">В Академии Данила Овчинникова продажи анализировали в Google Таблицах. Данные обновляли вручную, а показатели нельзя было настроить под свой магазин. Чтобы выйти на внешний рынок, Академия обратилась к нам за самостоятельным сервисом.</p>
+        <p class="hero-lede">Я исследовала рынок и задачи продавцов, спроектировала продукт и подготовила план выхода на рынок. С командой мы разработали сервис, протестировали его на продавцах Wildberries и передали готовую версию Академии.</p>
+      </div>
+      <div class="hero-visual"><img src="../assets/genera/hero.png" alt="Интерфейс GenEra на ноутбуке и экран входа" width="1245" height="780" fetchpriority="high"><a class="live-site-link" href="https://rnp.gen-era.ru" target="_blank" rel="noopener noreferrer">Перейти на сайт ↗</a></div>
+      <div class="hero-meta">
+        <div class="hero-facts" aria-label="Ключевые факты проекта">
+          <div><strong>≈ 6 месяцев</strong><span>до первой версии</span></div>
+          <div><strong>≈ 250</strong><span>аккаунтов продавцов за первые 2 месяца</span></div>
+          <div><strong>≈ 212 человек</strong><span>респонденты исследований на разных этапах</span></div>
+        </div>
+        <p class="team-note"><strong>Собрала команду · 8 человек.</strong> Я, 2 backend-разработчика, 2 UX/UI-дизайнера, 2 frontend-разработчика, 1 продуктовый аналитик.</p>
+        <nav class="case-jumps" aria-label="Перейти к разделу кейса">
+          <a href="#scope">Что вошло в MVP</a>
+          <a href="#fieldwork">Проверка на продавцах</a>
+          <a href="#handoff">Что получил заказчик</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="story-block context">
+      <div class="section-marker">01 / ОТПРАВНАЯ ТОЧКА</div>
+      <div class="story-body">
+        <h2>Продукт должен стать самостоятельным и выйти на внешний рынок</h2>
+        <p>Ученики Академии Данила Овчинникова пользовались внутренним инструментом в Google Таблицах для оперативного управления продажами на Wildberries — РНП («Рука на пульсе»). Он приносил пользу, но обновлялся вручную, не подстраивался под пользователя и требовал сопровождения. Для внешней аудитории этого было недостаточно.</p>
+        <p>При этом продавцы критиковали другие аналитические сервисы РНП: сложный вход, перегруженные интерфейсы, медленную работу с большим объёмом данных и расходящиеся показатели. Нужно было сохранить понятность исходной таблицы и создать самостоятельный сервис с автоматизацией, гибкими настройками и обучением внутри продукта.</p>
+      </div>
+    </section>
+
+    <section class="story-block" id="research">
+      <div class="section-marker">02 / ИССЛЕДОВАНИЕ</div>
+      <div class="story-body">
+        <h2>Что стоило сохранить в таблице и зачем продавцам был нужен сервис</h2>
+        <p>Я начала с рынка аналитики маркетплейсов: какие задачи решают крупные сервисы, как объясняют свою ценность и привлекают продавцов. Отдельно разобрала <strong>шесть решений с функцией «Рука на пульсе»</strong>. Сравнила, какие показатели видит продавец, как может настроить отчёт и какие ограничения остаются даже после подключения сервиса.</p>
+        <p>Затем сопоставила опыт двух аудиторий. У тех, кто уже работал с таблицей Академии, выясняла, что они используют каждый день. У продавцов за пределами курсов — как они собирают те же данные и где теряют время. В качественном исследовании участвовали <strong>32 человека</strong>, в количественном — <strong>130</strong>.</p>
+        <p>В отдельном опросе 24 продавцов <strong>75% смотрели данные каждый день</strong>, а 91,7% пользовались Excel или Google Таблицами. Формат был привычным. Трудности возникали, когда выгрузка запаздывала, а продавец вручную сводил цифры из нескольких источников. Поэтому я сохранила табличный интерфейс, а в основу MVP заложила автоматический сбор данных и настройку показателей по товарным группам.</p>
+        <details class="case-depth"><summary>Какие данные продавцы проверяли в первую очередь</summary><p>В опросе 24 продавцов 95,8% назвали важной эффективность рекламы, по 83,3% — остатки и оборачиваемость товаров, а также динамику продаж. При этом 66,7% отметили проблему ручного труда. В первой версии продавец мог собрать для группы товаров свой набор столбцов и вернуться к нему при следующей проверке.</p></details>
+        <details class="case-depth"><summary>Что исследование изменило в обучении и плане запуска</summary><p>Ученики Академии уже знали методику расчёта показателей. Продавцу со стороны предстояло разобраться в ней на данных своего магазина. Я предусмотрела объяснения внутри продукта и демодоступ. Для следующего этапа предложила сравнить два способа знакомства с сервисом — на тестовых данных и после подключения магазина. В плане эксперимента указала, как измерить переход к подключению и возвращаемость через неделю.</p></details>
+        <div class="image-stack">
+          <img src="../assets/genera/research.png" alt="Сравнение аналитических сервисов по возможностям" width="1280" height="714" loading="lazy">
+          <img src="../assets/genera/user-problems.png" alt="Сводка проблем продавцов, выявленных исследованием" width="1280" height="708" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="story-block" id="scope">
+      <div class="section-marker">03 / ГРАНИЦЫ MVP</div>
+      <div class="story-body">
+        <h2>Как из 30+ идей мы выбрали первую версию</h2>
+        <p>Я собрала <strong>более 30 идей</strong> и вместе с командой оценила их по RICE. Для MVP выбрала один сквозной сценарий. Продавец подключает магазин, собирает товарную группу и видит нужные показатели в таблице. Для этого потребовались автоматический сбор данных, настройка столбцов и права доступа для сотрудников. Остальные функции распределила по следующим релизам.</p>
+        <p>С дизайнерами я проработала путь от подключения магазина до первой настроенной таблицы. С технической командой сравнила варианты архитектуры по стоимости поддержки, ресурсам и возможностям масштабирования. Мы разделили разработку на два этапа. Сначала собрали MVP и проверили его с продавцами, затем разработали highload версию.</p>
+        <details class="case-depth"><summary>Посмотреть решения по функциям, гипотезам и архитектуре</summary>
+        <div class="image-stack">
+          <img src="../assets/genera/rnp-concept.png" alt="Концепция GenEra РНП" width="1396" height="769" loading="lazy">
+          <img src="../assets/genera/mvp-components.png" alt="Ключевые компоненты MVP" width="1394" height="764" loading="lazy">
+          <img src="../assets/genera/mvp-extra.png" alt="Дополнительный функционал MVP" width="1354" height="733" loading="lazy">
+          <img src="../assets/genera/table-settings.png" alt="Настройки товарных групп, периода и столбцов в GenEra" width="1360" height="760" loading="lazy">
+          <img src="../assets/genera/function-expansion.png" alt="Расширение функционала GenEra" width="1409" height="786" loading="lazy">
+          <img src="../assets/genera/hypotheses.png" alt="Работа с гипотезами для дальнейшей проработки функций" width="1280" height="719" loading="lazy">
+        </div>
+        <div class="architecture-visual"><a href="../assets/genera/architecture-options.png" target="_blank" rel="noopener" aria-label="Открыть сравнение вариантов архитектуры крупнее"><img src="../assets/genera/architecture-options.png" alt="Сравнение вариантов backend-архитектуры по сложности, масштабируемости и ресурсам" width="1966" height="1101" loading="lazy"></a></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="visual-story">
+      <div class="visual-copy">
+        <p class="section-marker">04 / ЧТО ПОЛУЧИЛОСЬ</p>
+        <h2>Свою аналитику можно собрать под задачу, а не подстраиваться под чужую таблицу</h2>
+        <p>Продавец видит товары и показатели в одном месте, настраивает группы, период и состав столбцов. Команда дизайна и разработки создала интерфейс, я руководила командой, отвечала за сценарии, состав первой версии и связь решений с исследованием.</p>
+        <ul class="product-advantages">
+          <li><strong>Данные устаревают</strong> → автоматическое обновление каждые 5–30 минут.</li>
+          <li><strong>Большие таблицы перегружают экран</strong> → веб-сервис показывает нужный срез данных и позволяет настроить его под задачу.</li>
+          <li><strong>Команда работает с разными уровнями доступа</strong> → владелец настраивает права менеджеров в личном кабинете.</li>
+        </ul>
+      </div>
+      <div class="product-figure"><img src="../assets/genera/table.png" alt="Товарная таблица GenEra с фильтрами и показателями" width="1193" height="713" loading="lazy"></div>
+    </section>
+
+    <section class="story-block">
+      <div class="section-marker">05 / ДЛЯ КОГО ПРОДУКТ</div>
+      <div class="story-body">
+        <h2>Один сервис — разные причины им пользоваться</h2>
+        <p>Я разделила аудиторию на основной, вторичный и дополнительный сегменты. Это помогло не смешивать запросы новичков и опытных селлеров и выбрать, кому показывать продукт сначала. В опросе 24 продавцов <strong>79,2%</strong> предпочли подписку, <strong>20,8%</strong> — оплату отдельных модулей. На основе потребностей сегментов и этого сигнала мы проработали тарифы и финансовую модель продукта: разный уровень доступа, поддержки и обучения для разных сценариев использования. Сегментация также стала основой для маркетинговой стратегии и онбординга.</p>
+        <div class="segment-tabs">
+          <details>
+            <summary>Основной сегмент <span aria-hidden="true">↗</span></summary>
+            <div class="image-stack">
+              <img src="../assets/genera/core-segment.png" alt="Основной сегмент аудитории GenEra, часть 1" width="1390" height="762" loading="lazy">
+              <img src="../assets/genera/core-segment-2.png" alt="Основной сегмент аудитории GenEra, часть 2" width="1407" height="772" loading="lazy">
+              <img src="../assets/genera/core-segment-3.png" alt="Основной сегмент аудитории GenEra, часть 3" width="1406" height="780" loading="lazy">
+            </div>
+          </details>
+          <details>
+            <summary>Вторичный сегмент <span aria-hidden="true">↗</span></summary>
+            <div class="image-stack">
+              <img src="../assets/genera/secondary-segment.png" alt="Вторичный сегмент аудитории GenEra, часть 1" width="1408" height="776" loading="lazy">
+              <img src="../assets/genera/secondary-segment-2.png" alt="Вторичный сегмент аудитории GenEra, часть 2" width="1397" height="767" loading="lazy">
+            </div>
+          </details>
+          <details>
+            <summary>Дополнительный сегмент <span aria-hidden="true">↗</span></summary>
+            <div class="image-stack">
+              <img src="../assets/genera/additional-segment.png" alt="Дополнительный сегмент аудитории GenEra, часть 1" width="1405" height="784" loading="lazy">
+              <img src="../assets/genera/additional-segment-2.png" alt="Дополнительный сегмент аудитории GenEra, часть 2" width="1398" height="767" loading="lazy">
+            </div>
+          </details>
+        </div>
+        <div class="image-stack tariff-visual"><a href="../assets/genera/tariffs.png" target="_blank" rel="noopener" aria-label="Открыть экран тарифов GenEra крупнее"><img src="../assets/genera/tariffs.png" alt="Экран четырёх тарифов GenEra с ценами и составом каждого тарифа" width="1654" height="986" loading="lazy"></a></div>
+      </div>
+    </section>
+
+    <section class="story-block">
+      <div class="section-marker">06 / АНАЛИТИКА ПРОДУКТА</div>
+      <div class="story-body">
+        <h2>Как понять, вошла ли GenEra в рабочий день продавца</h2>
+        <p>Я описала, как проследить путь от регистрации до регулярной работы и оплаты. Подключил ли продавец магазин? Настроил ли таблицу под себя? Вернулся ли к данным через неделю? Для этих шагов я определила события и показатели, включая настройку столбцов, экспорт, удержание и переход на платный тариф.</p>
+        <p>До открытого запуска мы собирали вопросы на интервью и в дневниках. Для следующего этапа я предложила объединять обращения в поддержку, короткие опросы в интерфейсе и данные о действиях пользователей. Так команда могла отличить ошибку в расчёте от случая, когда продавцу нужно объяснить показатель.</p>
+        <details class="case-depth"><summary>Как планировали собирать обратную связь</summary><div class="image-stack analytics-visuals">
+          <a href="../assets/genera/feedback-before.png" target="_blank" rel="noopener" aria-label="Открыть план сбора обратной связи до запуска крупнее"><img src="../assets/genera/feedback-before.png" alt="Сбор и обработка обратной связи до запуска" width="1342" height="737" loading="lazy"></a>
+          <a href="../assets/genera/feedback-after.png" target="_blank" rel="noopener" aria-label="Открыть план сбора обратной связи после запуска крупнее"><img src="../assets/genera/feedback-after.png" alt="Сбор и обработка обратной связи после запуска" width="1361" height="763" loading="lazy"></a>
+        </div></details>
+      </div>
+    </section>
+
+    <section class="story-block testing" id="fieldwork">
+      <div class="section-marker">07 / ПРОВЕРКА</div>
+      <div class="story-body">
+        <h2>Дневниковое исследование показало не только баги</h2>
+        <p>Вместе с лидом дизайна я провела две волны дневникового исследования. Мы разделили дневники поровну и вместе написали отчёт. За три недели <strong>50 участников</strong> подключали магазины, настраивали таблицы и сверяли показатели со своими инструментами. Из них <strong>10–15</strong> работали с сервисом постоянно. Если цифры расходились, команда проверяла расчёты. Если продавец терялся в настройках, мы уточняли сценарий и проверяли его снова.</p>
+        <p>По итогам всех доработок были исправлены <strong>9 из 9 критичных сценариев</strong>. Во время фокус-группы команда также добавила подсказки в справочник, сохранение запросов позиции в поиске и автоматическое сохранение новой товарной группы. Пользователи отмечали понятный интерфейс, визуализацию и возможность сосредоточиться на нужных показателях.</p>
+        <div class="image-stack ux-visuals">
+          <a href="../assets/genera/ux-what-users-liked.png" target="_blank" rel="noopener" aria-label="Открыть отзывы участников исследования крупнее"><img src="../assets/genera/ux-what-users-liked.png" alt="Что участники исследования оценили в GenEra; QR-код на слайде закрыт" width="2688" height="1512" loading="lazy"></a>
+          <a href="../assets/genera/ux-focus-group-changes.png" target="_blank" rel="noopener" aria-label="Открыть список доработок во время фокус-группы крупнее"><img src="../assets/genera/ux-focus-group-changes.png" alt="Функции, добавленные по итогам фокус-группы; QR-код на слайде закрыт" width="2688" height="1512" loading="lazy"></a>
+        </div>
+        <div class="cjm-card">
+          <h3>Карта пути пользователя</h3>
+          <p>По итогам исследования я собрала CJM для типового продавца: от регистрации и подключения магазина до работы с данными, окончания демо и выбора тарифа. Карта показывает, где пользователь теряется и какие улучшения мы предложили для каждого этапа.</p>
+          <a class="cjm-pdf-link" href="../assets/genera/cjm-genera.pdf" target="_blank" rel="noopener" type="application/pdf">Открыть CJM в PDF ↗</a>
+          <div class="cjm-preview">
+            <a href="../assets/genera/cjm-genera.pdf" target="_blank" rel="noopener" aria-label="Открыть CJM в PDF для чтения крупнее"><img src="../assets/genera/cjm-preview.png" alt="Обзор карты пути пользователя GenEra от регистрации до оплаты тарифа" width="2853" height="3430" loading="lazy"></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-block">
+      <div class="section-marker">08 / ОБУЧЕНИЕ В ПРОДУКТЕ</div>
+      <div class="story-body">
+        <h2>Сложный сервис должен помогать пользователю освоиться</h2>
+        <p>Я проработала инструкции и подсказки внутри продукта, интерактивный демо-доступ, курс по сервису и сценарии созвонов с аналитиками. Обучение стало отдельной частью пользовательского пути: не просто объяснить кнопки, а помочь продавцу понять данные и применить их к своему магазину.</p>
+        <div class="image-stack">
+          <img src="../assets/genera/next-steps.png" alt="Дальнейший план по ближайшим задачам" width="1352" height="743" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="story-block">
+      <div class="section-marker">09 / ВЫХОД НА РЫНОК</div>
+      <div class="story-body">
+        <h2>План выхода на рынок</h2>
+        <p>Я подготовила план выхода на рынок (GTM): этапы, стартовые сегменты, каналы, продуктовые метрики и механику сбора обратной связи. Отдельно описала ближайшие продуктовые задачи и образовательную механику.</p>
+        <div class="image-grid gtm-visuals">
+          <img src="../assets/genera/gtm-outline.png" alt="Содержание плана выхода на рынок" width="442" height="733" loading="lazy">
+          <img src="../assets/genera/gtm-timeline.png" alt="Таймлайн плана выхода GenEra на рынок" width="1366" height="677" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="outcome" id="handoff">
+      <p class="section-marker">10 / ИТОГ</p>
+      <h2>Продукт передали заказчику. Около 250 аккаунтов продавцов за первые два месяца</h2>
+      <div class="outcome-grid">
+        <p>Примерно за <strong>шесть месяцев</strong> мы с командой собрали и протестировали первую версию GenEra. За первые два месяца было <strong>около 250 аккаунтов продавцов</strong> с учётом участников дневникового исследования и первой волны запуска. Заказчику передали продукт с онбордингом, результаты пользовательской проверки, приоритеты доработок и дальнейший план выхода на рынок.</p>
+        <p>По итогам тестов мы закрыли все девять критичных сценариев. Например, сервис стал автоматически сохранять новую товарную группу, чтобы продавцу не приходилось собирать её заново.</p>
+      </div>
+    </section>
+
+    <nav class="next-case" aria-label="Следующий кейс"><a href="./itmo-course.html">Следующий кейс · Авторский курс для ИТМО →</a></nav>
+    <section class="contact-cta" aria-label="Связаться со мной">
+      <p class="contact-eyebrow">НА СВЯЗИ <span aria-hidden="true">↗</span></p>
+      <h2>Обсудим ваш продукт?</h2>
+      <p class="contact-intro">Если клиенты уже пользуются вашим внутренним инструментом, помогу проверить спрос за пределами компании, определить первую версию и собрать команду для запуска.</p>
+      <details class="contact-reveal">
+        <summary>Связаться со мной <span aria-hidden="true">↗</span></summary>
+        <div class="contact-links">
+          <a href="mailto:toropitcyna.e@gmail.com"><small>ПОЧТА</small><strong>toropitcyna.e@gmail.com</strong></a>
+          <a href="https://t.me/Gelassenheit_kt" target="_blank" rel="noopener noreferrer"><small>TELEGRAM</small><strong>@Gelassenheit_kt</strong></a>
+          <a href="tel:+79084429364"><small>ТЕЛЕФОН</small><strong>+7 908 442-93-64</strong></a>
+          <p>Могу пропустить звонок — лучше написать в мессенджер.</p>
+        </div>
+      </details>
+      <a class="back-to-cases" href="../index.html#cases">← Вернуться к кейсам</a>
+    </section>
+  </main>
+</body>
+</html>

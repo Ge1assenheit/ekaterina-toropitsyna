@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1254 1254">
+  <defs>
+    <filter id="feather" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="0.9"/>
+    </filter>
+    <mask id="hair" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254">
+      <rect width="1254" height="1254" fill="white"/>
+      <path filter="url(#feather)" d="M512 71 Q521 62 533 59 Q552 54 570 55 Q577 56 578 59 Q559 63 540 66 Z M576 70 Q592 68 605 70 Q611 72 610 78 Q601 78 593 75 Z"/>
+    </mask>
+  </defs>
+  <rect width="1254" height="1254" fill="white" mask="url(#hair)"/>
+</svg>
